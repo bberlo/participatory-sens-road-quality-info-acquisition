@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="title" content="Road quality user interface">
+		<meta name="description" content="The following user interface displays road quality in terms of an IRI number for different road segments on a map.">
+		
+		<title>Road quality user interface</title>
+		
+		<link rel="stylesheet" href="index.css">
+		<link rel="stylesheet" href="libraries/magnific-popup.css">
+		
+		<script type="text/javascript" src="libraries/jquery-1.11.1.min.js"></script>
+		<script type="text/javascript" src="libraries/jquery.magnific-popup.js"></script>
+		<script type="text/javascript" src="libraries/color.min.js"></script>
+		<script type="text/javascript" src="libraries/download.js"></script>
+		
+	</head>
+	<body>
+		<!-- The user interface control -->
+		<div id="controlUi">
+			<div id="controlUiContentWrapper">
+				<div id="extractButton" class="buttonStyle">
+					<p id="extractButtonText" class="textStyle">Extract road quality data</p>
+				</div>
+				<div style="border-right: 1px solid #c9c9c9;" id="aboutButton" class="buttonStyle">
+					<p id="extractButtonText" class="textStyle">About</p>
+				</div>
+			</div>
+		</div>
+		
+		<!-- The google map -->
+		<div id="googleMap"></div>
+		<div id="mapLegend">
+			<h4 id="legendTitle">IRI (International</h4>
+			<h4 id="legendTitle" style="margin-bottom: 15px;">Roughness Index):</h4>
+			<div id="gradientShape">
+				<hr style="margin-top: 0px;">
+				<hr>
+				<hr>
+				<hr>
+			</div>
+			<p style="margin-top: 0px;" class="yoloText">10.0</p>
+			<p class="yoloText">6.7</p>
+			<p class="yoloText">3.3</p>
+			<p class="yoloText">0.0</p>
+		</div>
+		<div id="dataExtractionMessage"></div>
+		<div id="dataExtractionPopup" class="small-dialog zoom-anim-dialog mfp-hide">
+			<form id="dataExtractionForm" method="post">
+				File name:
+				<input id="filename" type="text" name="filename"><br><br>
+				File extension:
+				<input class="radioButtons" type="radio" name="fileextension" value="json"> JSON
+				<input class="radioButtons" type="radio" name="fileextension" value="csv"> CSV<br><br>
+				<input id="submitButton" type="submit" value="Generate road quality data file">
+			</form>
+		</div>
+		<div id="aboutPopup" class="small-dialog zoom-anim-dialog mfp-hide">
+			<h2 class="aboutQuestionTitle">What is the road quality user interface?</h2>
+			<p class="aboutQuestionText">The road quality user interface lets you inspect the overall road quality in terms of an International Roughness Index (IRI for short) for different road segments.</p>
+			<p class="aboutQuestionText">If you are interested in data that is part of a certain area you can initiate a data extraction, mark the area of interest and generate a dataset that can be used for your own liking.</p>
+			<h2 class="aboutQuestionTitle">Are there any known bugs that I need to account for?</h2>
+			<p class="aboutQuestionText">If you initiate a data extraction please adjust the size of the area selection a little bit in order for the data to be extracted properly.</p>
+		</div>
+		<a id="initiatePopup" class="popup-with-zoom-anim" href="#dataExtractionPopup"></a>
+		<a id="initiatePopup2" class="popup-with-zoom-anim" href="#aboutPopup"></a>
+		
+		<!-- Scripts that need to be defined at the end of the body element for the webpage to load properly -->
+		<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyB_7-II1Njq2qS8i7VFnxffuBmDs2lNXRU"></script>
+		<script type="text/javascript" src="mapStyle.js"></script>		
+		<script type="text/javascript" src="index.js"></script>
+	</body>
+</html>

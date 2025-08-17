@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/deviceTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="n/a"
+        android:textSize="20sp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true" />
+
+    <TextView
+        android:id="@+id/deviceAddr"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textSize="12sp"
+        android:layout_below="@+id/deviceTitle"
+        android:layout_alignLeft="@+id/deviceTitle"
+        android:layout_alignStart="@+id/deviceTitle" />
+
+    <TextView
+        android:id="@+id/rssiInformation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="38dp"
+        android:text="TextView"
+        android:layout_alignBottom="@+id/deviceTitle"
+        android:layout_alignParentEnd="true" />
+
+    <TextView
+        android:id="@+id/hashCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/rssiInformation"
+        android:layout_below="@+id/rssiInformation"
+        android:text="TextView"
+        android:textColor="#fff" />
+
+</RelativeLayout>

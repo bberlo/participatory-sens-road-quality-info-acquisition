@@ -1,0 +1,164 @@
+* {
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+}
+
+html, body {
+	height: 100%;
+	background-color: #000;
+}
+
+#googleMap {
+	height: 100%;
+	width: 100%;
+}
+
+#mapLegend {
+	background-color: #fff;
+	font: normal 12px Arial;
+	padding: 10px;
+	margin: 10px;
+	height: 400px;
+	border-style: solid;
+	border-width: 1px;
+	border-color: #dbdbdb;
+	box-shadow: 0px 0px 5px #c9c9c9;
+}
+
+#gradientShape {
+	width: 50px;
+	height: 87%;
+	background: linear-gradient(hsl(0, 100%, 50%), hsl(60, 100%, 50%), hsl(120, 100%, 50%));
+	float: left;
+}
+
+hr {
+	width: 140%;
+	height: 1px;
+	border-bottom: none;
+	border-right: none;
+	border-left: none;
+	margin-top: 115px;
+}
+
+.yoloText {
+	margin-bottom: 97px;
+	margin-left: 80px;
+}
+
+#controlUi {
+	position: fixed;
+	top: 0;
+	right: 0;
+	left: 0;
+	z-index: 1000;
+	height: 60px;
+	background-color: #dbdbdb;
+	box-shadow: 0px 2px 0px #c9c9c9;
+}
+
+#controlUiContentWrapper {
+	margin: auto;
+	width: 400px;
+	height: 60px;
+	display: flex;
+}
+
+div.buttonStyle {
+	background-color: inherit;
+	height: inherit;
+	width: 200px;
+	border-left: 1px solid #c9c9c9;
+}
+
+div.buttonStyle:hover {
+	background-color: #d0d0d0;
+	height: inherit;
+	width: 200px;
+	transition-duration: 0.3s;
+}
+
+p.textStyle {
+	font: normal 16px Arial;
+	text-align: center;
+	padding-top: 19px;
+	color: #656565;
+}
+
+#dataExtractionForm {
+	font: normal 16px Arial;
+}
+
+#filename {
+	width: 156px;
+	margin-left: 68px;
+}
+
+.radioButtons {
+	margin-left: 40px;
+}
+
+#submitButton {
+	width: 305px;
+	height: 35px;
+}
+
+.aboutQuestionTitle {
+	font: normal 22px Arial;
+	margin-bottom: 15px;
+}
+
+.aboutQuestionText {
+	font: normal 14px Arial;
+	margin-bottom: 15px;
+}
+
+/* 
+The code below has been copied from a W3Schools tutorial about creating Android Toasts in the browser with CSS and Javascript:
+https://www.w3schools.com/howto/howto_js_snackbar.asp
+*/
+
+#dataExtractionMessage {
+    visibility: hidden;
+    min-width: 250px;
+	height: 29px;
+    margin-left: -335px;
+    background-color: #fff;
+    color: #000; 
+    text-align: center; 
+    border-radius: 2px;
+    padding: 16px; 
+    position: fixed; 
+    z-index: 1; 
+    left: 50%; 
+    bottom: 30px; 
+	font: normal 16px Arial;
+	box-shadow: 0px 2px 0px #c9c9c9;
+}
+
+#dataExtractionMessage.show {
+    visibility: visible;
+    -webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+    animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+@-webkit-keyframes fadein {
+    from {bottom: 0; opacity: 0;} 
+    to {bottom: 30px; opacity: 1;}
+}
+
+@keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+
+@-webkit-keyframes fadeout {
+    from {bottom: 30px; opacity: 1;} 
+    to {bottom: 0; opacity: 0;}
+}
+
+@keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
